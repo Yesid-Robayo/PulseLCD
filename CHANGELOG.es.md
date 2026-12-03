@@ -13,8 +13,9 @@ Cuando sale una versión nueva, se añade arriba con el mismo contenido que sus 
   servidor de Discord de todas mis apps, para pedir ayuda, reportar fallos y enterarte de las versiones nuevas. El
   servidor está en inglés. Los fallos ahora se reportan allí, con el formulario de `#bug-reports`.
 - **Reporta un problema desde la app.** **Ajustes → Acerca de** tiene dos carteles de Discord: **Únete al Discord** y
-  **Reportar en Discord**, que abre el servidor y la carpeta con `pulselcd.log` ya seleccionado para adjuntarlo en el
-  formulario.
+  **Reportar en Discord**, que abre el servidor y prepara `pulselcd-report.log`, una copia limpia del log, ya
+  seleccionada en su carpeta para adjuntarla en el formulario.
+- **Registro depurado:** más limpio y fácil de compartir en un reporte.
 - **Solo abre enlaces.** La app abre la invitación en tu navegador y no envía nada a Discord.
 
 ## 0.1.2

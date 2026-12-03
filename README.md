@@ -159,7 +159,7 @@ hasn't happened after short breaks. The cause isn't known yet. If you find somet
 <summary><b>It shows stripes or a shifted image</b></summary>
 
 It should clear by itself within a minute. If not, press **Repair**. If you can reproduce it, please report it on Discord with your
-`pulselcd.log`: it records how long every frame took.
+`pulselcd-report.log` (**Report on Discord** prepares it): it records how long every frame took.
 </details>
 
 <details>
@@ -214,8 +214,8 @@ PulseLCD has a place on Discord: **[Yesid's Workshop](https://discord.gg/xAa9xr9
 
 - **Ask for help** in `#apps-help`.
 - **Report a bug** in `#bug-reports`: the **Report a bug** button (or `/bug`) opens a form where you pick PulseLCD and
-  attach `pulselcd.log`. In the app, **Settings → About → Report on Discord** opens the server and the folder
-  with the log.
+  attach `pulselcd-report.log`. In the app, **Settings → About → Report on Discord** opens the server and prepares
+  that file, a copy of your log with no personal data, already selected in its folder.
 - **Hear about new versions** as soon as they come out.
 
 ## ☕ Support the project

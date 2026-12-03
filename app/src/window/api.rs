@@ -398,10 +398,17 @@ impl Api {
                 open_external(DISCORD);
                 None
             }
-            // el formulario de #bug-reports pide el log: se abre su carpeta para adjuntarlo
+            // el formulario de #bug-reports pide el log: se prepara su copia limpia y se abre su carpeta
             "report_discord" => {
                 open_external(DISCORD);
-                reveal(&paths::log_file());
+                match log::report_copy() {
+                    Ok(report) => reveal(&report),
+                    Err(e) => {
+                        // el log ya se escribe limpio: si la copia falla, se muestra el log
+                        log::error(&format!("no se pudo preparar pulselcd-report.log: {e}"));
+                        reveal(&paths::log_file());
+                    }
+                }
                 None
             }
             "pawnio" => {

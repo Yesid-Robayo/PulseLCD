@@ -156,8 +156,8 @@ activo o no, y no ha pasado tras pausas cortas. Aún no se sabe la causa. Si enc
 <details>
 <summary><b>Se ven franjas o la imagen corrida</b></summary>
 
-Debería limpiarse sola en menos de un minuto. Si no, pulsa **Reparar**. Si puedes repetirlo, repórtalo en Discord con tu `pulselcd.log`: ahí
-queda cuánto tardó cada cuadro.
+Debería limpiarse sola en menos de un minuto. Si no, pulsa **Reparar**. Si puedes repetirlo, repórtalo en Discord con tu `pulselcd-report.log`
+(lo prepara **Reportar en Discord**): ahí queda cuánto tardó cada cuadro.
 </details>
 
 <details>
@@ -213,8 +213,8 @@ apps. **El servidor está en inglés.**
 
 - **Pide ayuda** en `#apps-help`.
 - **Reporta un fallo** en `#bug-reports`: el botón **Report a bug** (o `/bug`) abre un formulario donde eliges PulseLCD
-  y adjuntas `pulselcd.log`. En la app, **Ajustes → Acerca de → Reportar en Discord** abre el servidor y la
-  carpeta del log.
+  y adjuntas `pulselcd-report.log`. En la app, **Ajustes → Acerca de → Reportar en Discord** abre el servidor y
+  prepara ese archivo, una copia de tu log sin datos personales, ya seleccionado en su carpeta.
 - **Entérate de las versiones nuevas** en cuanto salen.
 
 ## ☕ Apoya el proyecto

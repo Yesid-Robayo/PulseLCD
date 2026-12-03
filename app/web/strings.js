@@ -211,7 +211,7 @@ const STRINGS = {
   joinDiscord: ["Únete al Discord", "Join the Discord"],
   joinDiscordNote: ["Ayuda y aviso de cada versión nueva · en inglés", "Help and a ping for every new version"],
   reportDiscord: ["Reportar en Discord", "Report on Discord"],
-  reportDiscordNote: ["Abre el servidor y la carpeta de tu log", "Opens the server and your log's folder"],
+  reportDiscordNote: ["Abre el servidor y prepara una copia de tu log sin datos personales", "Opens the server and prepares a copy of your log with no personal data"],
   quit: ["Cerrar PulseLCD", "Quit PulseLCD"],
   quitNote: ["Detiene el programa y apaga la pantalla.", "Stops the program and turns the display off."],
 

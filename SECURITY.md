@@ -47,8 +47,10 @@ Only the latest version published in *Releases* receives fixes.
 
 ### Your data
 
-Everything is in `%APPDATA%\PulseLCD`: settings, your themes and the log, which doesn't record paths with your user name or your
-location. The window's browser data is in `%LOCALAPPDATA%\PulseLCD`.
+Everything is in `%APPDATA%\PulseLCD`: settings, your themes and the log. Each log line is cleaned before it's written: user
+folders, your Windows user name and PC name (even on their own), IP addresses other than 127.0.0.1, emails, MAC addresses, serial
+numbers and the weather location become marks such as `<user>` or `<ip>`. **Report on Discord** prepares `pulselcd-report.log`, a
+copy cleaned again line by line, so lines written by an earlier version are covered too. The window's browser data is in `%LOCALAPPDATA%\PulseLCD`.
 
 ### What it changes in your system
 
@@ -115,7 +117,10 @@ Solo la última versión publicada en *Releases* recibe correcciones.
 
 ### Tus datos
 
-Todo está en `%APPDATA%\PulseLCD`: los ajustes, tus temas y el registro, que no guarda rutas con tu nombre de usuario ni tu ubicación.
+Todo está en `%APPDATA%\PulseLCD`: los ajustes, tus temas y el registro. Cada línea del registro se limpia antes de escribirse: las
+carpetas de usuario, tu nombre de usuario de Windows y el del PC (aunque salgan sueltos), las IP salvo 127.0.0.1, los correos, las
+MAC, los números de serie y la ubicación del clima se cambian por marcas como `<user>` o `<ip>`. **Reportar en Discord** prepara
+`pulselcd-report.log`, una copia limpiada otra vez línea a línea, así que también cubre lo que escribió una versión anterior.
 Los datos del navegador de la ventana están en `%LOCALAPPDATA%\PulseLCD`.
 
 ### Qué cambia en tu sistema

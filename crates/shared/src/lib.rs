@@ -8,6 +8,7 @@ pub mod ipc;
 pub mod log;
 pub mod metrics;
 pub mod paths;
+pub mod redact;
 pub mod theme;
 
 pub const APP_NAME: &str = "PulseLCD";
