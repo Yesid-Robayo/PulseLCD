@@ -10,6 +10,7 @@
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue)](LICENSE)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-apoya%20el%20proyecto-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/yesidrobayo)
+[![Discord](https://img.shields.io/badge/Discord-%C3%BAnete%20al%20servidor-5865F2?logo=discord&logoColor=white)](https://discord.gg/xAa9xr9P8h)
 
 <br>
 
@@ -19,7 +20,7 @@
 
 > [!WARNING]
 > **Gratis y de código abierto, sin garantía.** PulseLCD lo hace una sola persona y se ofrece tal cual: puede que no funcione con tu
-> pantalla. Si tienes algún problema, abre un [*issue*](https://github.com/Yesid-Robayo/PulseLCD/issues) y trato de ayudarte.
+> pantalla. Si tienes algún problema, cuéntamelo en [Discord](https://discord.gg/xAa9xr9P8h) (en inglés) y trato de ayudarte.
 >
 > **Beta.** Se ha probado en una sola pantalla (mira el [estado de las pruebas](#-estado-de-las-pruebas)).
 
@@ -44,6 +45,7 @@ app tiene que arreglarlos sola**, sin que tengas que tocar el cable.
 - [Tecnología](#-tecnología)
 - [Desarrollo](#-desarrollo)
 - [Créditos](#-créditos)
+- [Comunidad](#-comunidad)
 - [Apoya el proyecto](#-apoya-el-proyecto)
 - [Licencia y contribuciones](#-licencia-y-contribuciones)
 
@@ -148,13 +150,13 @@ exactamente qué se instala: sus archivos en `C:\Program Files\PulseLCD` y una t
 Se colgó la LCD del panel. Su microcontrolador sigue vivo, por eso el brillo responde, pero no se dibuja nada. **Desconéctala y
 vuelve a conectarla.** PulseLCD no puede detectarlo: el panel sigue recibiendo cada cuadro a su velocidad normal, así que parece sano.
 En el equipo de pruebas pasa en más o menos la mitad de los encendidos tras horas con el PC apagado, con el Inicio rápido de Windows
-activo o no, y no ha pasado tras pausas cortas. Aún no se sabe la causa. Si encuentras algo que lo evite, abre un issue.
+activo o no, y no ha pasado tras pausas cortas. Aún no se sabe la causa. Si encuentras algo que lo evite, cuéntamelo en [Discord](https://discord.gg/xAa9xr9P8h).
 </details>
 
 <details>
 <summary><b>Se ven franjas o la imagen corrida</b></summary>
 
-Debería limpiarse sola en menos de un minuto. Si no, pulsa **Reparar**. Si puedes repetirlo, abre un issue con tu `pulselcd.log`: ahí
+Debería limpiarse sola en menos de un minuto. Si no, pulsa **Reparar**. Si puedes repetirlo, repórtalo en Discord con tu `pulselcd.log`: ahí
 queda cuánto tardó cada cuadro.
 </details>
 
@@ -203,6 +205,17 @@ cargo run -p pulselcd
 - [PawnIO](https://pawnio.eu/) de namazso, [PresentMon](https://github.com/GameTechDev/PresentMon) de Intel,
   [Open-Meteo](https://open-meteo.com/) y las bibliotecas de [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 - **Uso de IA:** esta app se desarrolló con ayuda de herramientas de IA.
+
+## 💬 Comunidad
+
+PulseLCD tiene un sitio en Discord: **[Yesid's Workshop](https://discord.gg/xAa9xr9P8h)**, el servidor de todas mis
+apps. **El servidor está en inglés.**
+
+- **Pide ayuda** en `#apps-help`.
+- **Reporta un fallo** en `#bug-reports`: el botón **Report a bug** (o `/bug`) abre un formulario donde eliges PulseLCD
+  y adjuntas `pulselcd.log`. En la app, **Ajustes → Acerca de → Reportar en Discord** abre el servidor y la
+  carpeta del log.
+- **Entérate de las versiones nuevas** en cuanto salen.
 
 ## ☕ Apoya el proyecto
 

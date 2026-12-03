@@ -7,6 +7,16 @@ notas en inglés y español y su SHA256 en [Releases](https://github.com/Yesid-R
 
 Cuando sale una versión nueva, se añade arriba con el mismo contenido que sus notas.
 
+## 0.2.0
+
+- **Servidor de Discord.** PulseLCD ya tiene un sitio en **[Yesid's Workshop](https://discord.gg/xAa9xr9P8h)**, el
+  servidor de Discord de todas mis apps, para pedir ayuda, reportar fallos y enterarte de las versiones nuevas. El
+  servidor está en inglés. Los fallos ahora se reportan allí, con el formulario de `#bug-reports`.
+- **Reporta un problema desde la app.** **Ajustes → Acerca de** tiene dos carteles de Discord: **Únete al Discord** y
+  **Reportar en Discord**, que abre el servidor y la carpeta con `pulselcd.log` ya seleccionado para adjuntarlo en el
+  formulario.
+- **Solo abre enlaces.** La app abre la invitación en tu navegador y no envía nada a Discord.
+
 ## 0.1.2
 
 - **Ya no sale el aviso del Inicio rápido de Windows.** Decía que el Inicio rápido dejaba la pantalla en negro al encender, pero

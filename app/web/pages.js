@@ -71,6 +71,14 @@ function setting(title, note, control) {
   return h("div.setting", h("div", h("b", title), note && h("span.note", note)), control);
 }
 
+// cartel de Discord: el símbolo oficial va siempre junto a la palabra «Discord», que lleva el título
+function discordBanner(title, note, onclick) {
+  return h("button.discord", { onclick },
+    h("img", { src: "/Discord-Symbol-White.png", alt: "" }),
+    h("span", h("b", title), h("small", note)),
+    icon("next"));
+}
+
 function head(title, sub, ...actions) {
   return h("div.head", h("div", h("h1", title), sub && h("p", sub)), actions.length ? h("div.row", ...actions) : null);
 }
@@ -646,6 +654,9 @@ function settingsPage() {
         setting(`PulseLCD ${s.version}`, t("aboutNote"), h("div.row",
           h("button.btn", { onclick: () => action("repository") }, t("github")),
           h("button.btn", { onclick: () => action("kofi") }, icon("heart"), t("kofi")))),
+        h("div.discord-row",
+          discordBanner(t("joinDiscord"), t("joinDiscordNote"), () => action("discord")),
+          discordBanner(t("reportDiscord"), t("reportDiscordNote"), () => action("report_discord"))),
         setting(t("checkUpdates"), t("checkUpdatesNote"), toggle(c.check_updates, async (on) => { await setConfig((x) => { x.check_updates = on; }); checkForUpdate(); })),
         setting(t("files"), null, h("button.btn", { onclick: () => action("open_log") }, t("openLog"))),
         setting(t("quit"), t("quitNote"), h("button.btn.danger", { onclick: () => action("quit") }, t("quit"))))),

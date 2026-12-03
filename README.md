@@ -10,6 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support%20the%20project-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/yesidrobayo)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/xAa9xr9P8h)
 
 <br>
 
@@ -19,7 +20,7 @@
 
 > [!WARNING]
 > **Free and open source, no warranty.** PulseLCD is made by one person and offered as is: it may not work with your display. If
-> you have any problem, open an [issue](https://github.com/Yesid-Robayo/PulseLCD/issues) and I'll try to help.
+> you have any problem, tell me on [Discord](https://discord.gg/xAa9xr9P8h) and I'll try to help.
 >
 > **Beta.** It has been tested on a single display (see the [test status](#-test-status)).
 
@@ -44,6 +45,7 @@ has to fix them by itself**, without you reaching for the cable.
 - [Technology](#-technology)
 - [Development](#-development)
 - [Credits](#-credits)
+- [Community](#-community)
 - [Support the project](#-support-the-project)
 - [License and contributions](#-license-and-contributions)
 
@@ -150,13 +152,13 @@ what gets installed: its files in `C:\Program Files\PulseLCD` and one scheduled 
 The panel's LCD hung. Its microcontroller is still alive, so brightness responds, but nothing is drawn. **Unplug it and plug it
 back in.** PulseLCD can't detect it: the panel keeps taking every frame at its normal speed, so it looks healthy. On the test
 machine it happens on about half of the power-ons after the PC has been off for hours, with Windows Fast Startup on or off, and it
-hasn't happened after short breaks. The cause isn't known yet. If you find something that prevents it, please open an issue.
+hasn't happened after short breaks. The cause isn't known yet. If you find something that prevents it, please tell me on [Discord](https://discord.gg/xAa9xr9P8h).
 </details>
 
 <details>
 <summary><b>It shows stripes or a shifted image</b></summary>
 
-It should clear by itself within a minute. If not, press **Repair**. If you can reproduce it, please open an issue with your
+It should clear by itself within a minute. If not, press **Repair**. If you can reproduce it, please report it on Discord with your
 `pulselcd.log`: it records how long every frame took.
 </details>
 
@@ -205,6 +207,16 @@ cargo run -p pulselcd
 - [PawnIO](https://pawnio.eu/) by namazso, [PresentMon](https://github.com/GameTechDev/PresentMon) by Intel,
   [Open-Meteo](https://open-meteo.com/) and the libraries in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 - **AI disclosure:** this app was developed with the help of AI tools.
+
+## 💬 Community
+
+PulseLCD has a place on Discord: **[Yesid's Workshop](https://discord.gg/xAa9xr9P8h)**, the server for all my apps.
+
+- **Ask for help** in `#apps-help`.
+- **Report a bug** in `#bug-reports`: the **Report a bug** button (or `/bug`) opens a form where you pick PulseLCD and
+  attach `pulselcd.log`. In the app, **Settings → About → Report on Discord** opens the server and the folder
+  with the log.
+- **Hear about new versions** as soon as they come out.
 
 ## ☕ Support the project
 

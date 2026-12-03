@@ -208,6 +208,10 @@ const STRINGS = {
   aboutNote: ["Hecho para que tu pantalla pequeña se cuide sola.", "Made so your small display looks after itself."],
   github: ["GitHub", "GitHub"],
   kofi: ["Apoyar en Ko-fi", "Support on Ko-fi"],
+  joinDiscord: ["Únete al Discord", "Join the Discord"],
+  joinDiscordNote: ["Ayuda y aviso de cada versión nueva · en inglés", "Help and a ping for every new version"],
+  reportDiscord: ["Reportar en Discord", "Report on Discord"],
+  reportDiscordNote: ["Abre el servidor y la carpeta de tu log", "Opens the server and your log's folder"],
   quit: ["Cerrar PulseLCD", "Quit PulseLCD"],
   quitNote: ["Detiene el programa y apaga la pantalla.", "Stops the program and turns the display off."],
 

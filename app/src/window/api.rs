@@ -25,6 +25,8 @@ use crate::{autostart, programs, themes, updates};
 
 const KOFI: &str = "https://ko-fi.com/yesidrobayo";
 const REPOSITORY: &str = "https://github.com/Yesid-Robayo/PulseLCD";
+/// Invitación permanente al servidor de Discord de las apps. La app solo la abre en el navegador.
+const DISCORD: &str = "https://discord.gg/xAa9xr9P8h";
 const PAWNIO_PAGE: &str = "https://pawnio.eu/";
 const QUIT_GRACE: std::time::Duration = std::time::Duration::from_millis(400);
 
@@ -63,6 +65,8 @@ fn asset(path: &str) -> Option<Asset> {
         "/pages.js" => file!("text/javascript; charset=utf-8", "pages.js"),
         "/editor.js" => file!("text/javascript; charset=utf-8", "editor.js"),
         "/strings.js" => file!("text/javascript; charset=utf-8", "strings.js"),
+        // símbolo oficial de Discord (kit de marca, sin modificar); va en el exe, nunca se descarga
+        "/Discord-Symbol-White.png" => file!("image/png", "Discord-Symbol-White.png"),
         _ => None,
     }
 }
@@ -390,6 +394,16 @@ impl Api {
                 open_external(REPOSITORY);
                 None
             }
+            "discord" => {
+                open_external(DISCORD);
+                None
+            }
+            // el formulario de #bug-reports pide el log: se abre su carpeta para adjuntarlo
+            "report_discord" => {
+                open_external(DISCORD);
+                reveal(&paths::log_file());
+                None
+            }
             "pawnio" => {
                 open_external(PAWNIO_PAGE);
                 None
@@ -507,9 +521,47 @@ fn open_external(target: &str) {
     }
 }
 
+/// Abre en el Explorador la carpeta de `file` con el archivo ya seleccionado, para adjuntarlo
+/// fácil. Si el archivo aún no existe, abre solo la carpeta.
+fn reveal(file: &std::path::Path) {
+    use windows_sys::Win32::System::Com::{COINIT_APARTMENTTHREADED, CoInitializeEx, CoUninitialize};
+    use windows_sys::Win32::UI::Shell::{ILCreateFromPathW, ILFree, SHOpenFolderAndSelectItems};
+    if file.is_file() {
+        let path = crate::wide(&file.to_string_lossy());
+        let shown = unsafe {
+            // la función necesita COM en este hilo; si ya estaba iniciado, solo suma una referencia
+            let com = CoInitializeEx(std::ptr::null(), COINIT_APARTMENTTHREADED as u32);
+            let item = ILCreateFromPathW(path.as_ptr());
+            let shown = !item.is_null() && SHOpenFolderAndSelectItems(item, 0, std::ptr::null(), 0) >= 0;
+            if !item.is_null() {
+                ILFree(item);
+            }
+            if com >= 0 {
+                CoUninitialize();
+            }
+            shown
+        };
+        if shown {
+            return;
+        }
+    }
+    if let Some(folder) = file.parent() {
+        open_external(&folder.to_string_lossy());
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn the_discord_symbol_is_served_from_the_exe_as_the_official_png() {
+        let asset = asset("/Discord-Symbol-White.png").expect("el símbolo debe estar en el exe");
+        assert_eq!(asset.mime, "image/png");
+        assert!(asset.body.starts_with(b"\x89PNG\r\n\x1a\n"));
+        // ancho y alto del IHDR: 528×400, el tamaño del kit de marca
+        assert_eq!(&asset.body[16..24], &[0, 0, 2, 16, 0, 0, 1, 144]);
+    }
 
     #[test]
     fn a_bmp_header_describes_the_image() {

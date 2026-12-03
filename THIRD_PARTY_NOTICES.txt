@@ -19,6 +19,12 @@ nvml.dll viene con el driver de NVIDIA / nvml.dll comes with the NVIDIA driver.
 Las fuentes se leen de C:\Windows\Fonts y no se redistribuyen.
 Fonts are read from C:\Windows\Fonts and are not redistributed.
 
+Logo de Discord / Discord logo: Discord-Symbol-White.png, del kit de marca de Discord
+(https://discord.com/branding), va dentro del programa sin modificar. / It ships inside the
+program, unmodified, from Discord's brand kit.
+The Discord logo is a trademark of Discord Inc., used only to link to the project's Discord
+server, following Discord's brand guidelines.
+
 ab_glyph 0.2.32                    Apache-2.0
                                    https://github.com/alexheretic/ab-glyph
 ab_glyph_rasterizer 0.1.10         Apache-2.0

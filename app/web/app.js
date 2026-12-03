@@ -34,6 +34,7 @@ const ICONS = {
   copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M5 16H4V4h12v1"/>',
   edit: '<path d="M4 20l1-5L16 4l4 4L9 19z"/>',
   back: '<path d="m15 6-6 6 6 6"/>',
+  next: '<path d="m9 6 6 6-6 6"/>',
   check: '<path d="m5 12 5 5 9-10"/>',
   update: '<path d="M12 20V6M6 12l6-6 6 6"/>',
   heart: '<path d="M12 20S4 15 4 9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.500C20 15 12 20 12 20z"/>',
